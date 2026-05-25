@@ -1,0 +1,1 @@
+file inizialw# progetto-info
